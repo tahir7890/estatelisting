@@ -1,0 +1,49 @@
+{
+  "name": "premium-real-estate-listing",
+  "version": "1.0.0",
+  "description": "A modern, responsive real estate listing application with advanced filtering, image slider, map integration, and contact forms",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx live-server --port=3000 --open=/",
+    "build": "echo 'Build complete - static files ready for deployment'",
+    "deploy": "echo 'Deploy to your preferred hosting service'",
+    "test": "echo 'No tests specified yet'"
+  },
+  "keywords": [
+    "real-estate",
+    "property-listing",
+    "real-estate-website",
+    "property-search",
+    "real-estate-ui",
+    "property-filtering",
+    "interactive-map",
+    "image-slider",
+    "responsive-design",
+    "modern-web-app"
+  ],
+  "author": "Real Estate Developer",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/premium-real-estate-listing.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/premium-real-estate-listing/issues"
+  },
+  "homepage": "https://github.com/yourusername/premium-real-estate-listing#readme",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "serve": "^14.2.0"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ]
+}
